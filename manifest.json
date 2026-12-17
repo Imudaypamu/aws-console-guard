@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "AWS Console Guard",
+  "short_name": "Console Guard",
+  "version": "1.0.0",
+  "description": "Colour-code AWS accounts in the console, warn about the wrong region and confirm destructive actions in production.",
+  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "action": {
+    "default_title": "AWS Console Guard",
+    "default_popup": "pages/popup.html",
+    "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png" }
+  },
+  "options_page": "pages/options.html",
+  "background": { "service_worker": "background.js" },
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://*.console.aws.amazon.com/*", "https://console.aws.amazon.com/*", "https://*.console.amazonaws-us-gov.com/*", "https://*.console.amazonaws.cn/*"],
+      "js": ["lib/guard.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
