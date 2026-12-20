@@ -2,6 +2,8 @@
 
 > Never run the wrong command in the wrong AWS account again.
 
+© 2026 Imudaypamu · Source: [github.com/Imudaypamu/aws-console-guard](https://github.com/Imudaypamu/aws-console-guard)
+
 **AWS Console Guard** is a Microsoft Edge and Google Chrome extension for anyone who works across several AWS accounts. Every AWS console page gets a coloured frame, an account pill and a `[PROD]` tab title. A wrong region is flagged. Delete, Terminate and Stop buttons in production ask you to confirm first.
 
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-1757ac) ![Edge](https://img.shields.io/badge/Edge-supported-0078d7) ![Chrome](https://img.shields.io/badge/Chrome-supported-4285f4) ![No tracking](https://img.shields.io/badge/data-stays%20local-00b894)
@@ -113,5 +115,5 @@ Workflow: `feature/*` → `develop` → `release` → `main` (tagged `vX.Y.Z`).
 
 ## License
 
-[MIT](LICENSE) © Imudaypamu
+[MIT](LICENSE) · © 2026 Imudaypamu · Source: [github.com/Imudaypamu/aws-console-guard](https://github.com/Imudaypamu/aws-console-guard)
 <!-- common:end -->
